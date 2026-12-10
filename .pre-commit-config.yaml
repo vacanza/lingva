@@ -12,7 +12,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: c0f278f1254ccc8fb09676bcdb8d847e7db493e5  # v0.17.4
+    rev: ef6cf06c079dd6b299dfc720b0f14400c9d168e1  # v0.17.5
     hooks:
       - id: ruff-check
       - id: ruff-format
@@ -23,6 +23,6 @@ repos:
       - id: isort
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: 3c6e76e10abcae02303212289efed3413350769c  # v2.30.6
+    rev: 44297c38117367c60ae9aeb270694de876ddcddf  # v2.31.1
     hooks:
       - id: pyproject-fmt
